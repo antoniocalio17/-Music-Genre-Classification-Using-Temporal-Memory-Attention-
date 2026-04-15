@@ -1,0 +1,21 @@
+#!/bin/bash
+#SBATCH --job-name=MEEEEEEEEEEEELOOOOOOOOOOOOOOOOOOOO
+#SBATCH --output=%A_%a.out
+#SBATCH --cpus-per-task=1
+#SBATCH --gres=gpu:2
+#SBATCH --ntasks=1
+#SBATCH --mem-per-cpu=16G
+#SBATCH --time=12:00:00
+#SBATCH --array=0-3
+
+module load Anaconda3
+source activate
+conda activate muzek
+
+# Model list
+declare -a models=("mel-only" "mel-chroma" "dual-bb" "res-mel")
+
+MODEL_NAME=${models[$SLURM_ARRAY_TASK_ID]}
+
+echo "Training model: $MODEL_NAME"
+python training.py --data_dir Data/genres_original --workers 2 --epochs 100 --model "$MODEL_NAME" --checkpoint_dir "$MODEL_NAME"

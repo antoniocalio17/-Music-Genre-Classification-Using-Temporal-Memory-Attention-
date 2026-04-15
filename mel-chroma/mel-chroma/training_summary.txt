@@ -1,0 +1,31 @@
+Model: mel-chroma
+Training completed at: 2025-04-16 04:04:56.391658
+Total epochs: 100
+Best validation accuracy: 74.00%
+Final training accuracy: 69.09%
+Final validation accuracy: 71.00%
+
+Per-class validation accuracy:
+  blues: 84.62%
+  classical: 85.71%
+  country: 40.00%
+  disco: 100.00%
+  hiphop: 77.78%
+  jazz: 58.33%
+  metal: 75.00%
+  pop: 77.78%
+  reggae: 66.67%
+  rock: 40.00%
+
+Training parameters:
+  data_dir: Data/genres_original
+  model: mel-chroma
+  batch_size: 16
+  epochs: 100
+  lr: 0.001
+  num_memory: 7
+  segment_duration: 3
+  checkpoint_dir: mel-chroma
+  workers: 2
+  resume: None
+  seed: 42

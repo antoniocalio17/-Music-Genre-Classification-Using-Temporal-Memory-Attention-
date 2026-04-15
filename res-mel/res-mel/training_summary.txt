@@ -1,0 +1,31 @@
+Model: res-mel
+Training completed at: 2025-04-16 07:02:52.695774
+Total epochs: 100
+Best validation accuracy: 80.00%
+Final training accuracy: 82.48%
+Final validation accuracy: 78.00%
+
+Per-class validation accuracy:
+  blues: 84.62%
+  classical: 71.43%
+  country: 70.00%
+  disco: 83.33%
+  hiphop: 77.78%
+  jazz: 91.67%
+  metal: 75.00%
+  pop: 77.78%
+  reggae: 83.33%
+  rock: 40.00%
+
+Training parameters:
+  data_dir: Data/genres_original
+  model: res-mel
+  batch_size: 16
+  epochs: 100
+  lr: 0.001
+  num_memory: 7
+  segment_duration: 3
+  checkpoint_dir: res-mel
+  workers: 2
+  resume: None
+  seed: 42

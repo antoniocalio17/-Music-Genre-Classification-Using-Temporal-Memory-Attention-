@@ -1,0 +1,31 @@
+Model: mel-only
+Training completed at: 2025-04-16 04:02:18.849278
+Total epochs: 100
+Best validation accuracy: 75.00%
+Final training accuracy: 72.84%
+Final validation accuracy: 70.00%
+
+Per-class validation accuracy:
+  blues: 69.23%
+  classical: 85.71%
+  country: 40.00%
+  disco: 83.33%
+  hiphop: 88.89%
+  jazz: 50.00%
+  metal: 75.00%
+  pop: 88.89%
+  reggae: 75.00%
+  rock: 20.00%
+
+Training parameters:
+  data_dir: Data/genres_original
+  model: mel-only
+  batch_size: 16
+  epochs: 100
+  lr: 0.001
+  num_memory: 7
+  segment_duration: 3
+  checkpoint_dir: mel-only
+  workers: 2
+  resume: None
+  seed: 42

@@ -1,0 +1,31 @@
+Model: dual-bb
+Training completed at: 2025-04-16 05:47:00.685723
+Total epochs: 100
+Best validation accuracy: 84.00%
+Final training accuracy: 82.23%
+Final validation accuracy: 79.00%
+
+Per-class validation accuracy:
+  blues: 69.23%
+  classical: 100.00%
+  country: 70.00%
+  disco: 100.00%
+  hiphop: 88.89%
+  jazz: 66.67%
+  metal: 75.00%
+  pop: 88.89%
+  reggae: 83.33%
+  rock: 40.00%
+
+Training parameters:
+  data_dir: Data/genres_original
+  model: dual-bb
+  batch_size: 16
+  epochs: 100
+  lr: 0.001
+  num_memory: 7
+  segment_duration: 3
+  checkpoint_dir: dual-bb
+  workers: 2
+  resume: None
+  seed: 42

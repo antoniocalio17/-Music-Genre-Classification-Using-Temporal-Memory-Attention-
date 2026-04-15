@@ -1,0 +1,13 @@
+{
+    "data_dir": "Data/genres_original",
+    "model": "mel-chroma",
+    "batch_size": 16,
+    "epochs": 100,
+    "lr": 0.001,
+    "num_memory": 7,
+    "segment_duration": 3,
+    "checkpoint_dir": "mel-chroma",
+    "workers": 2,
+    "resume": null,
+    "seed": 42
+}

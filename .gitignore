@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# Logs
+*.log
+# Dataset e file pesanti
+Data/
+data/
+datasets/
+*.zip
+*.tar
+*.gz
+# Modelli e checkpoint
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+weights/
+# Output numerici / artefatti ML
+*.npy
+*.npz
+*.h5
+*.onnx
+# Risultati e artefatti esperimenti
+evaluation_results/
+visualizations/
+runs/
+wandb/
+mlruns/
+tensorboard/
